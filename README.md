@@ -51,10 +51,6 @@ The objective is to help HR teams identify attrition patterns and make data-driv
 - Supports employee retention planning.
 - Enables data-driven HR decision-making.
 
-## 📷 Dashboard Preview
-
-![HR Analytics Dashboard](Images/HR_Analytics_Dashboard.png)
-
 ## 📁 Project Structure
 
 - Dashboard: Power BI dashboard file.
@@ -68,5 +64,6 @@ I am interested in Data Analytics, Business Intelligence, and MIS Reporting. I e
 
 **Career Interests:** Data Analyst | MIS Executive | Power BI Developer
 
----
-*This project is created for learning, portfolio development, and demonstrating practical Power BI analytics skills.*
+## Dashboard Preview
+
+![HR Analytics Dashboard](Images/HR_Analytics_Dashboard.webp)
