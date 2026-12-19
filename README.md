@@ -66,4 +66,4 @@ I am interested in Data Analytics, Business Intelligence, and MIS Reporting. I e
 
 ## Dashboard Preview
 
-![HR Dashboard](Images/HR Dashboard.png)
+![HR Analytics Dashboard](Images/HR_Analytics_Dashboard.webp)
