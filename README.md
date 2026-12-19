@@ -64,6 +64,6 @@ I am interested in Data Analytics, Business Intelligence, and MIS Reporting. I e
 
 **Career Interests:** Data Analyst | MIS Executive | Power BI Developer
 
-## Dashboard Preview
+## 📊 Dashboard Preview
 
-![HR Analytics Dashboard](Images/HR_Analytics_Dashboard.webp)
+![HR Analytics Dashboard](./Images/HR_Analytics_Dashboard.png)
